@@ -1,0 +1,32 @@
+name: waiting_room_app
+description: "Application de gestion de salle d'attente"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  fl_chart: ^0.66.0
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.5
+  supabase_flutter: ^2.10.3
+  intl: ^0.18.1
+  uuid: ^4.3.3
+  geolocator: ^10.1.0
+  connectivity_plus: ^5.0.2
+  # SQLite n'est pas utilisé en mode web
+  # sqflite: ^2.3.0
+  # path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
